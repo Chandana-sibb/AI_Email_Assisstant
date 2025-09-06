@@ -1,0 +1,22 @@
+# Ignore virtual environments
+venv/
+backend/venv/
+
+# Ignore Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore SQLite databases
+*.db
+*.sqlite3
+
+# Ignore node_modules (React frontend)
+node_modules/
+build/
+dist/
+
+# Ignore OS/Editor files
+.DS_Store
+Thumbs.db
