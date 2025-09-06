@@ -1,0 +1,10 @@
+Upgrading or downgrading is simple:
+
+Go to Billing > Subscriptions.
+
+Select a new plan.
+
+Review the price difference.
+
+Confirm the upgrade/downgrade.
+New features become available instantly.

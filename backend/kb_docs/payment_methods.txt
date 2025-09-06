@@ -1,0 +1,7 @@
+To manage payment methods:
+
+Navigate to Billing > Payment Options.
+
+Add or remove cards, wallets, or bank accounts.
+
+Ensure your details are up to date before the next billing cycle.

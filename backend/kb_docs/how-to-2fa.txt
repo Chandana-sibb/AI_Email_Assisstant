@@ -1,0 +1,9 @@
+To enable Two-Factor Authentication (2FA):
+1. Log in to your account.
+2. Navigate to "Security Settings".
+3. Click "Enable 2FA".
+4. Scan the QR code with an authenticator app (Google Authenticator, Authy, etc.).
+5. Enter the 6-digit verification code to confirm.
+6. Save your backup codes in a safe place.
+
+If you lose access to your 2FA device, contact support to reset 2FA.

@@ -1,0 +1,33 @@
+
+{
+  "Account & Security": {
+    "How to reset password": "kb_docs/how_to_reset_passwords.txt",
+    "How to enable 2FA": "kb_docs/how_to_2_fa.txt",
+    "Account recovery": "kb_docs/account_recovery.txt",
+    "Account closure": "kb_docs/account_closure.txt",
+    "Update profile": "kb_docs/update_profile.txt"
+  },
+  "Billing & Payments": {
+    "Billing and refunds": "kb_docs/billing_refunds.txt",
+    "Invoice request": "kb_docs/invoice_request.txt",
+    "Payment methods": "kb_docs/payment_methods.txt",
+    "Subscription upgrade": "kb_docs/subscription_upgrade.txt"
+  },
+  "Orders & Shipping": {
+    "Order cancellation": "kb_docs/order_cancellation.txt",
+    "Order modification": "kb_docs/order_modification.txt",
+    "Shipping delays": "kb_docs/shipping_delays.txt"
+  },
+  "Product & Technical Support": {
+    "Bug reporting": "kb_docs/bug_reporting.txt",
+    "Installation guide": "kb_docs/installation_guide.txt",
+    "System requirements": "kb_docs/system_requirements.txt",
+    "Compatibility issues": "kb_docs/compatibility_issues.txt"
+  },
+  "General Help & Requests": {
+    "Feature request": "kb_docs/feature_request.txt",
+    "Feedback submission": "kb_docs/feedback_submission.txt",
+    "Data privacy": "kb_docs/data_privacy.txt",
+    "Support contact": "kb_docs/support_contact.txt"
+  }
+}

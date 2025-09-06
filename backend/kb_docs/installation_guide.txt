@@ -1,0 +1,8 @@
+To install our software:
+
+Download the latest installer from Downloads.
+
+Run the setup wizard and follow prompts.
+
+Restart your system if required.
+For mobile apps, visit App Store/Google Play.

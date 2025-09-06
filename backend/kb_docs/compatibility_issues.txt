@@ -1,0 +1,9 @@
+If you face compatibility issues:
+
+Ensure your browser/app is updated.
+
+Check our System Requirements guide.
+
+Disable third-party plugins temporarily.
+
+If unresolved, raise a ticket with system details.

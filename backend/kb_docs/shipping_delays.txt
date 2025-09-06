@@ -1,0 +1,5 @@
+Sometimes shipments face delays due to logistics or weather.
+
+Track your order under Orders > Track Shipment.
+
+If delayed beyond 5 business days, contact support for escalation.

@@ -1,0 +1,9 @@
+Our app requires:
+
+OS: Windows 10+, macOS 12+, Linux (Ubuntu 20+)
+
+RAM: 4GB minimum (8GB recommended)
+
+Storage: 500MB free
+
+Network: Stable broadband connection

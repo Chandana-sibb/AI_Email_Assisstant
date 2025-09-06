@@ -1,0 +1,7 @@
+To cancel an order before it ships:
+
+Go to Orders > Active Orders.
+
+Select the order and click Cancel.
+
+If already shipped, request a Return/Refund instead.

@@ -1,0 +1,7 @@
+Your privacy matters. Key points:
+
+All data is encrypted (AES-256 at rest, TLS 1.3 in transit).
+
+We never sell personal data.
+
+You may request data deletion under Account Settings.

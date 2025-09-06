@@ -1,0 +1,9 @@
+If your account is locked or you’ve lost access, follow these steps:
+
+Go to the Account Recovery Page.
+
+Enter your registered email or phone number.
+
+Complete the verification step (security questions or OTP).
+
+If verification fails, contact support with proof of identity (e.g., billing info).

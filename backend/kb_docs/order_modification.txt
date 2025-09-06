@@ -1,0 +1,7 @@
+Need to change your order?
+
+Go to Orders > Modify Order.
+
+Update delivery address, quantity, or shipping method.
+
+Changes are only allowed before dispatch.

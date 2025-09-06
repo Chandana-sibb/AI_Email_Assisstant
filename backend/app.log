@@ -1,0 +1,124 @@
+2025-09-05 23:13:38 [INFO] Starting AI Email Assistant Flask app
+2025-09-05 23:13:38 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-05 23:13:38 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-05 23:13:38 [INFO]  * Restarting with stat
+2025-09-05 23:13:50 [INFO] Starting AI Email Assistant Flask app
+2025-09-05 23:13:50 [WARNING]  * Debugger is active!
+2025-09-05 23:13:50 [INFO]  * Debugger PIN: 130-712-990
+2025-09-05 23:27:57 [INFO] 127.0.0.1 - - [05/Sep/2025 23:27:57] "GET / HTTP/1.1" 200 -
+2025-09-05 23:27:57 [INFO] 127.0.0.1 - - [05/Sep/2025 23:27:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-05 23:33:41 [ERROR] Failed to fetch/store emails: (sqlite3.IntegrityError) UNIQUE constraint failed: emails.created_at
+[SQL: INSERT INTO emails (sender, subject, body, priority, priority_score, sentiment, draft_response, response, is_sent, resolved, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Chandana <schandana1703@gmail.com>', 'Support needed for software update', 'Hello,\r\nI need support for the upcoming software update. Please advise how to\r\nproceed.\r\n-Steve\r\n', 'Not urgent', 1.0, 'Neutral', "Subject: Re: Support needed for software update\n\nHello Steve,\n\nThank you for reaching out regarding the upcoming software update. I understand yo ... (1149 characters truncated) ... ore tailored assistance. Please feel free to reply with any further questions or details you might have.\n\nBest regards,\n\n[Your Name/Support Team]", None, 0, 0, '2025-09-05 23:09:36.000000')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-05 23:33:41 [INFO] 127.0.0.1 - - [05/Sep/2025 23:33:41] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:33:41 [INFO] 127.0.0.1 - - [05/Sep/2025 23:33:41] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:34:11 [ERROR] Failed to fetch/store emails: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 10
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 48
+}
+]
+2025-09-05 23:34:11 [INFO] 127.0.0.1 - - [05/Sep/2025 23:34:11] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:34:11 [INFO] 127.0.0.1 - - [05/Sep/2025 23:34:11] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:35:08 [ERROR] Failed to fetch/store emails: (sqlite3.IntegrityError) UNIQUE constraint failed: emails.created_at
+[SQL: INSERT INTO emails (sender, subject, body, priority, priority_score, sentiment, draft_response, response, is_sent, resolved, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('schandana1703@gmail.com', 'Re: Help', "Hi, I understand this is urgent. Let's reset your password immediately. Please confirm your registered email or username so we can proceed.", 'Urgent', 2.0, 'Neutral', 'Subject: Re: Help with Your Password\n\nHi there,\n\nI understand this is urgent and want to help you regain access to your account as quickly as pos ... (534 characters truncated) ... difficulties during this process, please reply to this email, and we\'ll be happy to assist you further.\n\nBest regards,\n\n[Your Name/Support Team]', None, 0, 0, '2025-09-04 17:39:30.000000')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-05 23:35:08 [INFO] 127.0.0.1 - - [05/Sep/2025 23:35:08] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:35:08 [INFO] 127.0.0.1 - - [05/Sep/2025 23:35:08] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:37:06 [ERROR] Failed to fetch/store emails: (sqlite3.IntegrityError) UNIQUE constraint failed: emails.created_at
+[SQL: INSERT INTO emails (sender, subject, body, priority, priority_score, sentiment, draft_response, response, is_sent, resolved, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('schandana1703@gmail.com', 'Re: Query', "Hi, I understand this is urgent. Let's reset your password immediately. Please confirm your registered email or username so we can proceed.", 'Urgent', 2.0, 'Neutral', 'Subject: Re: Query - Password Reset Assistance\n\nHello,\n\nI understand you need to reset your password urgently, and I\'m here to help you get this ... (644 characters truncated) ... e accessing your account, please don\'t hesitate to reach out again, and we\'ll be happy to assist you further.\n\nBest regards,\n\nYour Support Team', None, 0, 0, '2025-09-04 17:39:01.000000')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-05 23:37:06 [INFO] 127.0.0.1 - - [05/Sep/2025 23:37:06] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:37:06 [INFO] 127.0.0.1 - - [05/Sep/2025 23:37:06] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:37:09 [ERROR] Failed to fetch/store emails: (sqlite3.IntegrityError) UNIQUE constraint failed: emails.created_at
+[SQL: INSERT INTO emails (sender, subject, body, priority, priority_score, sentiment, draft_response, response, is_sent, resolved, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('schandana1703@gmail.com', 'Re: Query', "Hi, I understand this is urgent. Let's reset your password immediately. Please confirm your registered email or username so we can proceed.", 'Urgent', 2.0, 'Neutral', 'Subject: Re: Query - Your Password Reset Request\n\nHi there,\n\nThanks for reaching out! I understand the urgency of getting your password reset so  ... (806 characters truncated) ... ant to ensure you regain access to your account as smoothly as possible.\n\nBest regards,\n\n[Your Name/Support Team]\nProfessional Support Assistant', None, 0, 0, '2025-09-04 17:39:01.000000')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-05 23:37:09 [INFO] 127.0.0.1 - - [05/Sep/2025 23:37:09] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:37:09 [INFO] 127.0.0.1 - - [05/Sep/2025 23:37:09] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:39:16 [INFO] Starting AI Email Assistant Flask app
+2025-09-05 23:39:16 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-05 23:39:16 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-05 23:39:16 [INFO]  * Restarting with stat
+2025-09-05 23:39:29 [INFO] Starting AI Email Assistant Flask app
+2025-09-05 23:39:29 [WARNING]  * Debugger is active!
+2025-09-05 23:39:29 [INFO]  * Debugger PIN: 130-712-990
+2025-09-05 23:42:37 [ERROR] Failed to fetch/store emails: (sqlite3.IntegrityError) UNIQUE constraint failed: emails.created_at
+[SQL: INSERT INTO emails (sender, subject, body, priority, priority_score, sentiment, draft_response, response, is_sent, resolved, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Chandana <schandana1703@gmail.com>', 'Query about billing cycle', 'Hi,\r\nI have a query regarding my billing cycle dates. Could you please provide\r\nthe details?\r\nThanks,\r\nBruce\r\n', 'Not urgent', 1.0, 'Neutral', 'Subject: Re: Query about billing cycle\n\nHi Bruce,\n\nThanks for reaching out to us. I understand you\'re looking for information regarding your bil ... (287 characters truncated) ... his information or need further assistance, please don\'t hesitate to let us know. We\'re happy to help!\n\nBest regards,\n\n[Your Name/Support Team]', None, 0, 0, '2025-09-05 23:08:31.000000')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-05 23:42:37 [INFO] 127.0.0.1 - - [05/Sep/2025 23:42:37] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:42:37 [INFO] 127.0.0.1 - - [05/Sep/2025 23:42:37] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:43:36 [INFO] 127.0.0.1 - - [05/Sep/2025 23:43:36] "GET /analytics HTTP/1.1" 200 -
+2025-09-05 23:43:36 [INFO] 127.0.0.1 - - [05/Sep/2025 23:43:36] "GET /analytics HTTP/1.1" 200 -
+2025-09-05 23:44:37 [ERROR] Failed to fetch/store emails: (sqlite3.IntegrityError) UNIQUE constraint failed: emails.created_at
+[SQL: INSERT INTO emails (sender, subject, body, priority, priority_score, sentiment, draft_response, response, is_sent, resolved, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('schandana1703@gmail.com', 'Re: Help', "Hi, I understand this is urgent. Let's reset your password immediately. Please confirm your registered email or username so we can proceed.", 'Urgent', 2.0, 'Neutral', 'Subject: Re: Help - Your Password Reset Request\n\nHi there,\n\nI understand you\'re looking to reset your password urgently, and I\'m here to guide  ... (727 characters truncated) ... hin a few minutes, please don\'t hesitate to reach out to us again. We\'re ready to provide further assistance.\n\nBest regards,\n\nYour Support Team', None, 0, 0, '2025-09-04 17:39:11.000000')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-05 23:44:37 [INFO] 127.0.0.1 - - [05/Sep/2025 23:44:37] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:44:37 [INFO] 127.0.0.1 - - [05/Sep/2025 23:44:37] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:44:42 [ERROR] Failed to fetch/store emails: (sqlite3.IntegrityError) UNIQUE constraint failed: emails.created_at
+[SQL: INSERT INTO emails (sender, subject, body, priority, priority_score, sentiment, draft_response, response, is_sent, resolved, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('schandana1703@gmail.com', 'Re: Help', "Hi, I understand this is urgent. Let's reset your password immediately. Please confirm your registered email or username so we can proceed.", 'Urgent', 2.0, 'Neutral', 'Subject: Re: Help\n\nHi there,\n\nI understand this is urgent, and you need to reset your password quickly. I\'m here to help you get back into your  ... (861 characters truncated) ... t in your reply.\n\nWe\'re committed to helping you access your account.\n\nBest regards,\n\n[Your Name/Support Team]\nProfessional Support Assistant', None, 0, 0, '2025-09-04 17:39:11.000000')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-09-05 23:44:42 [INFO] 127.0.0.1 - - [05/Sep/2025 23:44:42] "[35m[1mGET /fetch HTTP/1.1[0m" 500 -
+2025-09-05 23:44:42 [INFO] 127.0.0.1 - - [05/Sep/2025 23:44:42] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:46:45 [INFO] 127.0.0.1 - - [05/Sep/2025 23:46:45] "GET /fetch HTTP/1.1" 200 -
+2025-09-05 23:46:45 [INFO] 127.0.0.1 - - [05/Sep/2025 23:46:45] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:51:22 [INFO] 127.0.0.1 - - [05/Sep/2025 23:51:22] "GET /fetch HTTP/1.1" 200 -
+2025-09-05 23:51:22 [INFO] 127.0.0.1 - - [05/Sep/2025 23:51:22] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:51:34 [INFO] 127.0.0.1 - - [05/Sep/2025 23:51:34] "GET /fetch HTTP/1.1" 200 -
+2025-09-05 23:51:34 [INFO] 127.0.0.1 - - [05/Sep/2025 23:51:34] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:55:04 [INFO] 127.0.0.1 - - [05/Sep/2025 23:55:04] "OPTIONS /emails/5 HTTP/1.1" 200 -
+2025-09-05 23:55:04 [INFO] 127.0.0.1 - - [05/Sep/2025 23:55:04] "PATCH /emails/5 HTTP/1.1" 200 -
+2025-09-05 23:55:11 [INFO] 127.0.0.1 - - [05/Sep/2025 23:55:11] "POST /emails/5/approve HTTP/1.1" 200 -
+2025-09-05 23:55:26 [INFO] 127.0.0.1 - - [05/Sep/2025 23:55:26] "GET /fetch HTTP/1.1" 200 -
+2025-09-05 23:55:26 [INFO] 127.0.0.1 - - [05/Sep/2025 23:55:26] "GET /emails HTTP/1.1" 200 -
+2025-09-05 23:55:29 [INFO] 127.0.0.1 - - [05/Sep/2025 23:55:29] "POST /resolve/5 HTTP/1.1" 200 -
+2025-09-05 23:56:06 [INFO] 127.0.0.1 - - [05/Sep/2025 23:56:06] "GET /analytics HTTP/1.1" 200 -
+2025-09-05 23:56:06 [INFO] 127.0.0.1 - - [05/Sep/2025 23:56:06] "GET /analytics HTTP/1.1" 200 -
+2025-09-06 00:20:35 [INFO] 127.0.0.1 - - [06/Sep/2025 00:20:35] "GET / HTTP/1.1" 200 -
+2025-09-06 08:24:00 [INFO] Starting AI Email Assistant Flask app
+2025-09-06 08:24:00 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-06 08:24:00 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-06 08:24:00 [INFO]  * Restarting with stat
+2025-09-06 08:24:15 [INFO] Starting AI Email Assistant Flask app
+2025-09-06 08:24:15 [WARNING]  * Debugger is active!
+2025-09-06 08:24:15 [INFO]  * Debugger PIN: 130-712-990
+2025-09-06 08:24:34 [INFO] 127.0.0.1 - - [06/Sep/2025 08:24:34] "GET /fetch HTTP/1.1" 200 -
+2025-09-06 08:24:34 [INFO] 127.0.0.1 - - [06/Sep/2025 08:24:34] "GET /emails HTTP/1.1" 200 -
+2025-09-06 08:24:40 [INFO] 127.0.0.1 - - [06/Sep/2025 08:24:40] "GET /fetch HTTP/1.1" 200 -
+2025-09-06 08:24:40 [INFO] 127.0.0.1 - - [06/Sep/2025 08:24:40] "GET /emails HTTP/1.1" 200 -
+2025-09-06 08:25:00 [INFO] 127.0.0.1 - - [06/Sep/2025 08:25:00] "GET /fetch HTTP/1.1" 200 -
+2025-09-06 08:25:00 [INFO] 127.0.0.1 - - [06/Sep/2025 08:25:00] "GET /emails HTTP/1.1" 200 -
+2025-09-06 08:25:05 [INFO] 127.0.0.1 - - [06/Sep/2025 08:25:05] "GET /fetch HTTP/1.1" 200 -
+2025-09-06 08:25:05 [INFO] 127.0.0.1 - - [06/Sep/2025 08:25:05] "GET /emails HTTP/1.1" 200 -
+2025-09-06 08:31:26 [INFO] 127.0.0.1 - - [06/Sep/2025 08:31:26] "OPTIONS /emails/2 HTTP/1.1" 200 -
+2025-09-06 08:31:26 [INFO] 127.0.0.1 - - [06/Sep/2025 08:31:26] "PATCH /emails/2 HTTP/1.1" 200 -
+2025-09-06 08:31:37 [INFO] 127.0.0.1 - - [06/Sep/2025 08:31:37] "POST /emails/2/approve HTTP/1.1" 200 -
+2025-09-06 08:31:47 [INFO] 127.0.0.1 - - [06/Sep/2025 08:31:47] "GET /fetch HTTP/1.1" 200 -
+2025-09-06 08:31:47 [INFO] 127.0.0.1 - - [06/Sep/2025 08:31:47] "GET /emails HTTP/1.1" 200 -
+2025-09-06 08:31:53 [INFO] 127.0.0.1 - - [06/Sep/2025 08:31:53] "POST /resolve/2 HTTP/1.1" 200 -
+2025-09-06 08:33:37 [INFO] 127.0.0.1 - - [06/Sep/2025 08:33:37] "GET /analytics HTTP/1.1" 200 -
+2025-09-06 08:33:38 [INFO] 127.0.0.1 - - [06/Sep/2025 08:33:38] "GET /analytics HTTP/1.1" 200 -

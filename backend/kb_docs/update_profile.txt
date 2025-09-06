@@ -1,0 +1,8 @@
+To update your profile:
+
+Go to My Account > Profile Settings.
+
+Update your name, email, phone, or password.
+
+Click Save Changes.
+For sensitive updates (email/phone), verification may be required.

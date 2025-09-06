@@ -1,0 +1,7 @@
+Need an invoice or receipt?
+
+Go to Billing > Transactions.
+
+Select the order and click Download Invoice.
+
+For older transactions, raise a ticket with order ID.
